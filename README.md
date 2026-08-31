@@ -1,0 +1,38 @@
+# FDE: Zero to Architect
+
+Hi, I'm **Himanshu Kumar Dwivedi** — Technical Lead & Solution Architect with **8 years** of experience building enterprise systems on Salesforce, integrations, and AI.
+
+This repo is my open learning log for the **Forward Deployed Engineer** path: going from engineering fundamentals to designing and shipping systems in front of real customers.
+
+---
+
+## What you'll get from here
+
+- Practical notes on the skills an FDE actually uses day to day — not theory dumps
+- Working code samples for integrations, APIs, auth flows and data pipelines
+- Notes on the customer-facing side: discovery, scoping, POCs, escalations
+- Architecture write-ups with the trade-offs spelled out, including the options I rejected
+- End-to-end capstone projects with design docs and demos
+
+Useful if you're moving from developer to a customer-facing engineering or architect role, or you just want an honest record of what the journey looks like.
+
+---
+
+## How this repo is built
+
+I add one folder at a time as I work through a topic. Each folder holds my notes plus any code for that topic. Nothing here is pre-planned filler — if a folder exists, I've done the work.
+
+---
+
+## About me
+
+- 8 years across Salesforce architecture, integrations, and enterprise GenAI
+- Domains: Public Sector, Financial Services, Healthcare, Supply Chain
+- B.Tech in Computer Science, AKTU Lucknow
+- [GitHub](https://github.com/89himanshu-dwivedi) · [Trailblazer](https://www.salesforce.com/trailblazer/hdwivedi2)
+
+---
+
+## License
+
+MIT — take anything useful.
