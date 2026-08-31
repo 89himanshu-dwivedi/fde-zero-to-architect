@@ -1,6 +1,8 @@
 # FDE: Zero to Architect
 
-Hi, I'm **Himanshu Kumar Dwivedi** — Technical Lead & Solution Architect with **8 years** of experience building enterprise systems on Salesforce, integrations, and AI.
+Hi, I'm **Himanshu Kumar** — Technical Lead & Solution Architect with **8 years** of experience building enterprise systems on Salesforce, integrations, and AI.
+
+I work at **CRISIL Ltd, an S&P Global company**, on S&P Global projects.
 
 This repo is my open learning log for the **Forward Deployed Engineer** path: going from engineering fundamentals to designing and shipping systems in front of real customers.
 
@@ -26,6 +28,7 @@ I add one folder at a time as I work through a topic. Each folder holds my notes
 
 ## About me
 
+- Technical Lead & Solution Architect at **CRISIL Ltd, an S&P Global company** — currently on S&P Global projects
 - 8 years across Salesforce architecture, integrations, and enterprise GenAI
 - Domains: Public Sector, Financial Services, Healthcare, Supply Chain
 - B.Tech in Computer Science, AKTU Lucknow
